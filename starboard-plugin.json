@@ -1,0 +1,49 @@
+{
+ "manifest_version": 1,
+ "id": "stallboard-submission-test",
+ "name": "Stallboard submission test",
+ "version": "0.0.1",
+ "description": "A throwaway plug-in used once to test Stallboard's submission flow. Do not install it.",
+ "author": "TheMightyTRexUK",
+ "licence": "MIT",
+ "homepage": "https://github.com/TheMightyTRex/stallboard-submission-test",
+ "support_url": "https://github.com/TheMightyTRex/stallboard-submission-test/issues",
+ "starboard_api": ">=1.14 <2.0",
+ "permissions": [
+  "network:lan"
+ ],
+ "containers": [
+  {
+   "name": "main",
+   "image": "ghcr.io/themightytrex/starboard-plugin-examples@sha256:d17861624b22bc09dc409ab5209100c201f853fa435d649e886015daa183eddf",
+   "port": 8080,
+   "network": "lan",
+   "volumes": [
+    "data"
+   ],
+   "env": {
+    "EXAMPLE": "line-speed"
+   }
+  }
+ ],
+ "resources": {
+  "main": {
+   "memory": 64,
+   "cpus": 0.25
+  }
+ },
+ "health": "/health",
+ "logo": {
+  "file": "logo.svg",
+  "alt": "Stallboard submission test logo"
+ },
+ "changes": [
+  {
+   "version": "0.0.1",
+   "date": "2026-12-12",
+   "changed": [
+    "First and only version, made to test the Stallboard submission flow."
+   ]
+  }
+ ]
+}
